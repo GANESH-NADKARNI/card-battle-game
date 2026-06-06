@@ -1,0 +1,8 @@
+{
+  "name": "card-battle-backend",
+  "version": "1.0.0",
+  "dependencies": [
+    "crow",
+    "asio"
+  ]
+}

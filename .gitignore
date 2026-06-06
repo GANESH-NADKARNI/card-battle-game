@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Build directories
+build/
+dist/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+
+# Vite
+vite.svg
+# vcpkg installation
+vcpkg/
