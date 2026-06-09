@@ -95,7 +95,7 @@ cgame/
 ## Clone Repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/GANESH-NADKARNI/card-battle-game.git
 cd cgame
 ```
 
